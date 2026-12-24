@@ -1,28 +1,28 @@
 class Fearlezz < Formula
   desc "Proof for work done by AI agents"
   homepage "https://github.com/fearlezz-dev/fearlezz"
-  version "0.12.1"
+  version "0.13.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.12.1/fearlezz-aarch64-apple-darwin.tar.gz"
-      sha256 "b93d251c0e17328db713f34737356e23afb4bfd061bda8958357f8f1fa00e130"
+      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.13.0/fearlezz-aarch64-apple-darwin.tar.gz"
+      sha256 "ca282d8cb5b1661b3fa8f6751d580d8f5d4174c07a8f39e5009e5718a0aa9cb2"
     end
     on_intel do
-      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.12.1/fearlezz-x86_64-apple-darwin.tar.gz"
-      sha256 "370b4b87aa70cac813acf39cadfd81140ee10b04f7d9524924f5650ef0646440"
+      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.13.0/fearlezz-x86_64-apple-darwin.tar.gz"
+      sha256 "0cd3f38951a0430d3476ff37aed643192fedb9016a8a5dc48afeea529976b6ef"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.12.1/fearlezz-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3fe4080e8deb5bce1cd5a5414ace8eb30066a1f5feace342b2ac5358e9b10ee0"
+      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.13.0/fearlezz-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "77d8e82ce65a0e8ad516cc00e7524a36f25f17420e401a7cb9d28c1116bc0084"
     end
     on_intel do
-      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.12.1/fearlezz-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6282b944ec0693dcfbb9fc11e0f6553428b1edcd908e4f9918001846c71335af"
+      url "https://github.com/fearlezz-dev/fearlezz/releases/download/v0.13.0/fearlezz-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a99d071f48b05acebadc57c1314e8c641002328dec88c3cc42f60e6d1d0d51c9"
     end
   end
 
